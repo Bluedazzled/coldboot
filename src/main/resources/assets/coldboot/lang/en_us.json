@@ -1,0 +1,13 @@
+{
+  "itemGroup.coldboot": "Example Mod Tab",
+  "block.coldboot.example_block": "Example Block",
+  "item.coldboot.example_item": "Example Item",
+
+  "coldboot.configuration.title": "Cold Boot Configs",
+  "coldboot.configuration.section.coldboot.common.toml": "Cold Boot Configs",
+  "coldboot.configuration.section.coldboot.common.toml.title": "Cold Boot Configs",
+  "coldboot.configuration.items": "Item List",
+  "coldboot.configuration.logDirtBlock": "Log Dirt Block",
+  "coldboot.configuration.magicNumberIntroduction": "Magic Number Text",
+  "coldboot.configuration.magicNumber": "Magic Number"
+}
