@@ -1,6 +1,5 @@
 package notacommodore64.coldboot;
 
-import net.minecraft.world.level.block.Blocks;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -15,9 +14,9 @@ public class ColdBoot {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public ColdBoot(IEventBus modBus, ModContainer modContainer) {
-        LOGGER.info("r");
         Register.BLOCKS.register(modBus);
         Register.ITEMS.register(modBus);
         Register.BLOCK_ENTITY_TYPES.register(modBus);
+        Register.MENUS.register(modBus);
     }
 }

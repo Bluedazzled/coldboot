@@ -1,4 +1,4 @@
-package notacommodore64.coldboot;
+package notacommodore64.coldboot.blocks;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.block.entity.BlockEntity;
