@@ -19,6 +19,4 @@ public class GenericComputerMenu extends AbstractContainerMenu {
     public boolean stillValid(Player player) {
         return true;
     }
-
-
 }
